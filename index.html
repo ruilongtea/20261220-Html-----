@@ -19,47 +19,22 @@
   </style>
 </head>
 <body>
-  <h1>h1 標題範例：愛家</h1>
-  <h2>h2 標題範例：家的重要</h2>
-  <h3>h3 標題範例：安心的地方</h3>
-  <h4>h4 標題範例：家人陪伴</h4>
-  <h5>h5 標題範例：珍惜時光</h5>
-  <h6>h6 標題範例：常常回家</h6>
-
-  <p><strong>p 段落範例：</strong>家是我們休息與分享生活的地方。</p>
-  <p><strong>br 換行範例：</strong>記得常常回家看看。<br>和家人分享今天的生活。</p>
-  <p><a href="#contact">a 超連結範例：前往回家心意表單</a></p>
-  <p><strong>img 圖片範例：</strong><br><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 640'%3E%3Crect width='640' height='640' fill='%23f2e8d5'/%3E%3Ctext x='320' y='340' text-anchor='middle' font-size='64'%3E愛家%3C/text%3E%3C/svg%3E" alt="愛家的示意圖片" width="640" height="640"></p>
-
-  <div>
-    <p><strong>div 區塊容器範例：</strong>這段文字放在 div 區塊裡。</p>
-  </div>
-
-  <p><strong>table 表格範例：</strong></p>
-  <table>
-    <thead>
-      <tr>
-        <th>時刻</th>
-        <th>和家人做的事</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td>晚餐</td>
-        <td>一起吃飯聊天</td>
-      </tr>
-    </tbody>
-  </table>
-
-  <p><strong>form 表單範例：</strong></p>
-  <div id="contact">
-    <form>
-      <label for="message">愛家，想對家人說：</label>
-      <input id="message" name="message" type="text">
-      <button type="submit">送出心意</button>
-    </form>
-  </div>
-
-  <button type="button">立即回家</button>
+  <header class="site-header">
+    <h1 class="logo">我的部落格</h1>
+    <nav class="menu" aria-label="主要導覽">
+      <a href="#">首頁</a> | <a href="#">文章</a>
+    </nav>
+  </header>
+  <main class="content-wrapper">
+    <section class="left-content" aria-label="文章列表">
+      <article class="post">
+        <h2 class="post-title">如何用 AI 輔助寫程式</h2>
+        <p class="post-body">內容文字...</p>
+      </article>
+    </section>
+    <aside class="sidebar">
+      <h2 class="widget-title">熱門文章</h2>
+    </aside>
+  </main>
 </body>
 </html>
